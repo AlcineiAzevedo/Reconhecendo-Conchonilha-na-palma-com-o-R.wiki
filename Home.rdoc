@@ -1,0 +1,6 @@
+Oi Pessoal,
+Este post refere-se a uma vídeo aula demonstrando como estimar a área da palma forrageira atacada por conchonilha por meio da segmentação de imagens no software R.
+
+São utilizadas duas abordagens para a segmentação: Redes neurais artificiais (mlp) e modelo linear generalizado (logit).
+
+Segue abaixo o link do video, a imagem utilizada e as rotinas do R.
